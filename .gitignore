@@ -1,0 +1,13 @@
+
+# Private database credentials
+config.local.php
+.env
+
+# Uploaded documents
+uploads/
+
+# Editor settings
+.vscode/
+
+# Log files
+*.log

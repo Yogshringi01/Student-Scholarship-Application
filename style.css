@@ -1,0 +1,231 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Navigation bar */
+
+.navbar {
+    background-color: #173b60;
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+.nav-menu a:hover {
+    color: #93c5fd;
+}
+
+/* Homepage hero section */
+
+.hero {
+    background: linear-gradient(120deg, #173b60, #2563eb);
+    color: white;
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+.tagline {
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero .btn {
+    margin: 5px;
+}
+
+/* Scholarship cards */
+
+h2 {
+    color: #173b60;
+    font-weight: bold;
+}
+
+.scholarship-card {
+    background-color: white;
+    padding: 28px;
+    border-radius: 8px;
+    border-top: 4px solid #2563eb;
+    height: 100%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s;
+}
+
+.scholarship-card:hover {
+    transform: translateY(-4px);
+}
+
+.scholarship-card h4 {
+    color: #173b60;
+}
+
+/* Application process */
+
+.process {
+    background-color: #e2e8f0;
+}
+
+.step-number {
+    background-color: #2563eb;
+    color: white;
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Footer */
+
+footer {
+    background-color: #173b60;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero {
+        padding: 55px 15px;
+    }
+
+    .nav-menu a {
+        margin-left: 10px;
+        font-size: 14px;
+    }
+}
+
+/* Scholarship application form */
+
+.form-container {
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.section-heading {
+    color: #173b60;
+    font-size: 20px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.2);
+}
+
+.form-check {
+    margin-bottom: 8px;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+@media (max-width: 600px) {
+    .form-container {
+        padding: 20px;
+    }
+}
+
+/* Application confirmation page */
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    line-height: 75px;
+    background-color: #16a34a;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+.table th {
+    width: 40%;
+    color: #173b60;
+}
+
+.table td,
+.table th {
+    padding: 12px;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+/* Print application receipt */
+
+@media print {
+
+    .navbar,
+    footer,
+    .btn {
+        display: none !important;
+    }
+
+    body {
+        background-color: white;
+    }
+
+    .form-container {
+        box-shadow: none;
+        padding: 0;
+    }
+}
